@@ -22,9 +22,12 @@ def z_des(cislo, zaklad): #zaklad-jaka soustava 2 8 16
         prevedene_cislo = cislo_na_text(zbytek) + prevedene_cislo
         cislo = cislo // zaklad
     return prevedene_cislo
+10
 
 print("Zadejte číslo v desítkové soustavě:")
-pocitani = int(input())
-print("")
-while pocitani >= 0:
-    print(f{cislona})
+cislo = int(input())
+pocitani = 0
+print(f"{'Desítková':<10} | {'Dvojková':<10} | {'Osmičková':<10} | {'Šestnáctková':<10}")
+while  cislo >= pocitani :
+    print(f"{pocitani:<10} | {z_des(pocitani, 2):<10} | {z_des(pocitani, 8):<10} | {z_des(pocitani, 16):<10}")
+    pocitani += 1
